@@ -3,7 +3,7 @@
 
 
 
-# Bangladesh Stock Market: 100 Frequently Asked Questions
+# Bangladesh Stock Market: 50 Frequently Asked Questions
 
 ## 1. What is the Dhaka Stock Exchange (DSE)?
 The DSE is Bangladesh’s main stock exchange, based in Dhaka. It was established in 1954 and is a public limited company. It has over 300 listed companies trading equities, bonds, mutual funds, and other securities. The DSE uses an electronic trading system (DSE Flex) and is regulated by the Bangladesh Securities and Exchange Commission (BSEC).
